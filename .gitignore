@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Restricted dataset
+data_hourly.xlsx
+
+# Generated experiment outputs
+data_windows.xlsx
+cv_windows.xlsx
+final_forecast_vs_actual.xlsx
+best_SCSCA-LSTM_params.json
+hpo_trials_log.csv
+early_stopping_log.csv
+best_SCSCA-LSTM.h5
+attention_weights.xlsx
+attention_weights.npz
+attention_outputs/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary Excel files
+~$*.xlsx
